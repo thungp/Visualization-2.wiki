@@ -10,6 +10,7 @@ application.windows32
 application.windows64
 )
 FYSA:
+Process will also clobber (by overwriting the java files in the application.windows32/64 directory (beware if you start making changes to java files in that directory from netbeans). 
 Processing 3.x also packages the relevant jar files in a folder called lib.  However, it may be more convenient w/i netbeans
 to define a central location for processing core jar files.
 Also appears that netbeans is git aware and 
