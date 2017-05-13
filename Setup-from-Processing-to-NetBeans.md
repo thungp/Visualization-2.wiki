@@ -57,3 +57,10 @@ also, can look at Profoessor Ida's video https://2ds.datascience.smu.edu/mod/pag
 With this process documented above, Processing export already appears to do the conversion of PDE to java
 for you. 
 the converted source code will live in this location:
+\Processing\orb_plot_progression\spherePlot007_oop_java\application.windows64\source
+and the steps above assume your netbeans project will use that location for your source.
+Not sure if there is any good reason, to want to go back to the processng world, but if you do, make sure you manually 
+copy any changes back to your original PDE at the root sketch directory. In this particular case:
+D:\data\code\viz_2\Visualization-2\Processing\orb_plot_progression\spherePlot007_oop_java\spherePlot007_oop_java.pde
+
+
