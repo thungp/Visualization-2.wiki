@@ -49,3 +49,11 @@ Find the source directory under <Project Name> then the Java File which should h
 (e.g. spherePlot007_oop_java.java) Right Click and Run File.
 
 
+An eclipse reference to manually convert from processing to Eclipse: https://processing.org/tutorials/eclipse/
+Note: 
+Per this https://forum.processing.org/one/topic/convert-java-to-pde.html
+If you want to go back, need to do it by hand. (just kind of use the tutorial in reverse, I suppose.
+also, can look at Profoessor Ida's video https://2ds.datascience.smu.edu/mod/page/view.php?id=4854 (if you were in section 402).  
+With this process documented above, Processing export already appears to do the conversion of PDE to java
+for you. 
+the converted source code will live in this location:
